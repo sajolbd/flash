@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/cart/page": "/cart",
+  "/about/page": "/about",
+  "/account/page": "/account",
+  "/category/page": "/category",
+  "/checkout/page": "/checkout",
+  "/login/page": "/login",
+  "/contact/page": "/contact",
+  "/page": "/",
+  "/reviews/page": "/reviews",
+  "/products/page": "/products",
+  "/product/[slug]/page": "/product/[slug]",
+  "/policies/page": "/policies",
+  "/wishlist/page": "/wishlist"
+}
